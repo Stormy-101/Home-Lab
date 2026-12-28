@@ -73,5 +73,4 @@ A personal home laboratory built using an old Dell Latitude E7270 laptop. The go
 - [ ] Upgrade SSD to 512 GB or 1 TB.
 - [ ] Configure reliable Ethernet connectivity.
 
-
 This project focuses on learning by building. Instead of purchasing dedicated server hardware immediately, an existing laptop will be repurposed into a practical home lab.
