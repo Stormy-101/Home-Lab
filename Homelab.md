@@ -1,5 +1,7 @@
 # Home Lab Project
 
+![Home Lab Setup](https://github.com/Stormy-101/Home-Lab/blob/00149e3f92a3d0bfb9adb420fc52f361ed86b765/download%20(37).jpg)
+
 A personal home laboratory built using an old Dell Latitude E7270 laptop. The goal is to transform the laptop into a self-hosted server for learning Linux administration, networking, virtualization, Docker, cybersecurity, and infrastructure management.
 
 ## Hardware Specifications
